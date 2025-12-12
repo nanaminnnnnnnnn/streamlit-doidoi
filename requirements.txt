@@ -1,0 +1,10 @@
+streamlit
+requests
+Pillow
+pandas
+google-genai
+geopy
+googlemaps
+pydeck
+streamlit-geolocation
+openpyxl
