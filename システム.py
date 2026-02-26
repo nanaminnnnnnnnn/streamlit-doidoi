@@ -79,7 +79,7 @@ st.markdown("""
 # ----------------------------------------------------
 
 # --- Google Maps APIキーを設定 ---
-API_KEY = os.environ.get("GOOGLE_MAPS_API_KEY", "AIzaSyDreCzBroIiwfSnraoJid5upeCnJxLs7TA")
+API_KEY = os.environ.get("GOOGLE_MAPS_API_KEY",)
 gmaps = googlemaps.Client(key=API_KEY)
 
 
@@ -547,4 +547,5 @@ if st.session_state.search_performed and st.session_state.user_location_data and
                 # CSSで中央寄せを試みるためのダミー要素
                 st.markdown("<div style='height: 20px;'></div>", unsafe_allow_html=True)
                 st.button(f"詳細へ ({spot['label']})", on_click=select_spot, args=(spot['label'],), key=f"select_{spot['label']}")
+
 
